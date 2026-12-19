@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "holidays>=0.111",
     "jupyterlab>=4.7.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
