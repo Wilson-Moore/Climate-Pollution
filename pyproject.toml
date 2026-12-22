@@ -10,11 +10,14 @@ requires-python = ">=3.14"
 dependencies = [
     "holidays>=0.111",
     "jupyterlab>=4.7.0",
+    "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
     "pyarrow>=26.0.1",
     "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
+    "torch>=2.16.0",
     "tqdm>=4.70.2",
 ]
 
